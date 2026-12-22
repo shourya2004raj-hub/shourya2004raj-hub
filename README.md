@@ -15,11 +15,9 @@
 <a href="https://phish-detect-delta.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-PhishDetect-06b6d4?style=for-the-badge&logo=vercel&logoColor=white" alt="PhishDetect Live Demo" /></a>
 <a href="https://page-pulse-sigma-opal.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Page_Pulse-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Page Pulse Live Demo" /></a>
 
-<!-- Optional: replace & uncomment when ready
 <br />
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
--->
+<a href="https://www.linkedin.com/in/shourya2004raj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shourya2004raj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -70,13 +68,13 @@ I build practical, end-to-end systems at the intersection of **applied AI/ML**, 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,react,vite,fastapi,vercel,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,html,css,react,vite,fastapi,vercel,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
 
 </div>
 
 | Area | Tools & Technologies |
 | :--- | :--- |
-| **Languages & Web** | Python, JavaScript, HTML, CSS, React 19, Vite, Chrome Extensions (MV3) |
+| **Languages & Web** | C, C++, Python, JavaScript, HTML, CSS, React 19, Vite, Chrome Extensions (MV3) |
 | **Backend & Deployment** | FastAPI, REST APIs, Streamlit, Vercel, Render |
 | **AI / ML & Security** | Applied NLP, Sentiment Analysis, URL Feature Engineering, Explainable ML, Research Evaluation |
 
