@@ -82,6 +82,29 @@ I build practical, end-to-end systems at the intersection of **applied AI/ML**, 
 
 ---
 
+## Certifications
+
+<div align="center">
+
+<a href="https://coursera.org/verify/NDE1ZV1RG3H9"><img src="https://img.shields.io/badge/University_of_Colorado-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera — University of Colorado" /></a>
+<img src="https://img.shields.io/badge/Microsoft_%26_LinkedIn-Generative_AI-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft and LinkedIn Generative AI" />
+<img src="https://img.shields.io/badge/LinkedIn_Learning-Python_DSA-0284c7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Learning Python DSA" />
+<img src="https://img.shields.io/badge/NPTEL-IIT_Madras_%C2%B7_IIT_Kanpur-0891b2?style=for-the-badge&labelColor=0f172a" alt="NPTEL Certifications" />
+
+</div>
+
+<br />
+
+| Certification | Issuer | Date | Highlight |
+| :--- | :--- | :--- | :--- |
+| **Advanced System Security Topics** | University of Colorado (Coursera) | Nov 2024 | [Verify Credential](https://coursera.org/verify/NDE1ZV1RG3H9) |
+| **Python Data Structures and Algorithms** | LinkedIn Learning | Nov 2024 | Data Structures · Python · Algorithms |
+| **Career Essentials in Generative AI** | Microsoft & LinkedIn | Mar 2024 | Learning Path · AI & Computer Ethics |
+| **Enhancing Soft Skills and Personality** | NPTEL · IIT Kanpur | Feb–Apr 2024 | **Elite + Silver (77%)** |
+| **Python for Data Science** | NPTEL · IIT Madras | Jan–Feb 2024 | 4-Week Certified Course |
+
+---
+
 ## GitHub Analytics
 
 <div align="center">
