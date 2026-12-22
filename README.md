@@ -78,8 +78,6 @@ I build practical, end-to-end systems at the intersection of **applied AI/ML**, 
 | **Backend & Deployment** | FastAPI, REST APIs, Streamlit, Vercel, Render |
 | **AI / ML & Security** | Applied NLP, Sentiment Analysis, URL Feature Engineering, Explainable ML, Research Evaluation |
 
-> *Tip: you can append more icons anytime in the `skillicons.dev` URL (e.g., `cpp,java,sql,docker,pytorch,sklearn,linux`).*
-
 ---
 
 ## Certifications
