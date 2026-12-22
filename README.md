@@ -95,10 +95,6 @@ I build practical, end-to-end systems at the intersection of **applied AI/ML**, 
 
 <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shourya2004raj-hub&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
 
-<br />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=shourya2004raj-hub&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=f8fafc&area=true&area_color=0c4a6e&hide_border=true" alt="Contribution Activity Graph" />
-
 </div>
 
 ---
